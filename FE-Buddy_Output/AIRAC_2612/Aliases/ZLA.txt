@@ -56304,6 +56304,7 @@
 .idNVA .echo \n\n--VA--\n3LD:\t\t\tNVA\nTELEPHONY:\t\s\sNOVA\nVIRTUAL ORG:\tNOVA\n
 .idNVC .echo \n\n3LD:\t\t\tNVC\nTELEPHONY:\t\s\sNAV CAN\nCOMPANY:\t\tNAV CANADA\nCOUNTRY:\t\tCANADA\n
 .idNVD .echo \n\n3LD:\t\t\tNVD\nTELEPHONY:\t\s\sNORDVIND\nCOMPANY:\t\tAVION EXPRESS\nCOUNTRY:\t\tLITHUANIA\n
+.idNVE .echo \n\n--VA--\n3LD:\t\t\tNVE\nTELEPHONY:\t\s\sSCHOONER\nVIRTUAL ORG:\tAIR NAVIGATOR\n
 .idNVJ .echo \n\n3LD:\t\t\tNVJ\nTELEPHONY:\t\s\sNOUVINTER\nCOMPANY:\t\tFLY INTERNATIONAL AIRWAYS\nCOUNTRY:\t\tTUNISIA\n
 .idNVK .echo \n\n3LD:\t\t\tNVK\nTELEPHONY:\t\s\sVARTOVSKAVIA\nCOMPANY:\t\tNIZHNEVARTOVSKAVIA\nCOUNTRY:\t\tRUSSIAN FEDERATION\n
 .idNVM .echo \n\n3LD:\t\t\tNVM\nTELEPHONY:\t\s\sNAVIERA\nCOMPANY:\t\tNAVIERA MEXICANA, S.A. DE C.V.\nCOUNTRY:\t\tMEXICO\n
@@ -57955,7 +57956,7 @@
 .idSCF .echo \n\n3LD:\t\t\tSCF\nTELEPHONY:\t\s\sSOCOFER\nCOMPANY:\t\tSOCOFER, LDA\nCOUNTRY:\t\tANGOLA\n\n\t\t+\n\n--VA--\n3LD:\t\t\tSCF\nTELEPHONY:\t\s\sSKYDREAM\nVIRTUAL ORG:\tTIANMENG\n
 .idSCG .echo \n\n3LD:\t\t\tSCG\nTELEPHONY:\t\s\sCOSTA CALIDA\nCOMPANY:\t\tSERVICIOS AEREOS COSTA CALIDA, S.L.\nCOUNTRY:\t\tSPAIN\n
 .idSCH .echo \n\n3LD:\t\t\tSCH\nTELEPHONY:\t\s\sOCEAN BIRD\nCOMPANY:\t\tSEYCHELLES AIRLINES PTY LTD\nCOUNTRY:\t\tSEYCHELLES\n
-.idSCHOONER .echo \n\n--VA--\n3LD:\t\t\tHFX\nTELEPHONY:\t\s\sSCHOONER\nVIRTUAL ORG:\tSCOTIA AIR\n
+.idSCHOONER .echo \n\n--VA--\n3LD:\t\t\tHFX\nTELEPHONY:\t\s\sSCHOONER\nVIRTUAL ORG:\tSCOTIA AIR\n\n\t\t+\n\n--VA--\n3LD:\t\t\tNVE\nTELEPHONY:\t\s\sSCHOONER\nVIRTUAL ORG:\tAIR NAVIGATOR\n
 .idSCI .echo \n\n3LD:\t\t\tSCI\nTELEPHONY:\t\s\sSAN CRISTOBAL\nCOMPANY:\t\tSERVICIOS AEREOS SAN CRISTOBAL\nCOUNTRY:\t\tMEXICO\n
 .idSCIENCE .echo \n\n3LD:\t\t\tEVM\nTELEPHONY:\t\s\sSCIENCE\nCOMPANY:\t\tNATURAL ENVIRONMENT RESEARCH COUNCIL\nCOUNTRY:\t\tUNITED KINGDOM\n
 .idSCIENCEQUEST .echo \n\n3LD:\t\t\tSIQ\nTELEPHONY:\t\s\sSCIENCE QUEST\nCOMPANY:\t\tATMOSPHERIC RESEARCH BOULDER\nCOUNTRY:\t\tUNITED STATES\n
@@ -79780,7 +79781,7 @@ ZAB:
 .CWTFF .echo \nF behind F: \n3 NM On Approach\n3 NM Directly Behind
 .CWTGF .echo \nG behind F: \n3 NM On Approach\n3 NM Directly Behind
 .CWTHF .echo \nH behind F: \n3 NM On Approach\n3 NM Directly Behind
-.CWTHF .echo \nI behind F: \n4 NM On Approach\n3 NM Directly Behind
+.CWTIF .echo \nI behind F: \n4 NM On Approach\n3 NM Directly Behind
 
 .CWTAG .echo \nA behind G: \n3 NM On Approach\n3 NM Directly Behind
 .CWTBG .echo \nB behind G: \n3 NM On Approach\n3 NM Directly Behind
@@ -79798,7 +79799,7 @@ ZAB:
 .CWTDH .echo \nD behind H: \n3 NM On Approach\n3 NM Directly Behind
 .CWTEH .echo \nE behind H: \n3 NM On Approach\n3 NM Directly Behind
 .CWTFH .echo \nF behind H: \n3 NM On Approach\n3 NM Directly Behind
-.CWTHH .echo \nG behind H: \n3 NM On Approach\n3 NM Directly Behind
+.CWTGH .echo \nG behind H: \n3 NM On Approach\n3 NM Directly Behind
 .CWTHH .echo \nH behind H: \n3 NM On Approach\n3 NM Directly Behind
 .CWTIH .echo \nI behind H: \n3 NM On Approach\n3 NM Directly Behind
 
