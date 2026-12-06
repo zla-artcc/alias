@@ -58,7 +58,7 @@
 .CWTFF .echo \nF behind F: \n3 NM On Approach\n3 NM Directly Behind
 .CWTGF .echo \nG behind F: \n3 NM On Approach\n3 NM Directly Behind
 .CWTHF .echo \nH behind F: \n3 NM On Approach\n3 NM Directly Behind
-.CWTHF .echo \nI behind F: \n4 NM On Approach\n3 NM Directly Behind
+.CWTIF .echo \nI behind F: \n4 NM On Approach\n3 NM Directly Behind
 
 .CWTAG .echo \nA behind G: \n3 NM On Approach\n3 NM Directly Behind
 .CWTBG .echo \nB behind G: \n3 NM On Approach\n3 NM Directly Behind
@@ -76,7 +76,7 @@
 .CWTDH .echo \nD behind H: \n3 NM On Approach\n3 NM Directly Behind
 .CWTEH .echo \nE behind H: \n3 NM On Approach\n3 NM Directly Behind
 .CWTFH .echo \nF behind H: \n3 NM On Approach\n3 NM Directly Behind
-.CWTHH .echo \nG behind H: \n3 NM On Approach\n3 NM Directly Behind
+.CWTGH .echo \nG behind H: \n3 NM On Approach\n3 NM Directly Behind
 .CWTHH .echo \nH behind H: \n3 NM On Approach\n3 NM Directly Behind
 .CWTIH .echo \nI behind H: \n3 NM On Approach\n3 NM Directly Behind
 
